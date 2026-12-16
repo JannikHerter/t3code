@@ -12823,7 +12823,7 @@
   "85da5e5141fa2893": "No se pudo desvincular la issue",
   "8b025c5face1b204": "No se pudo vincular la issue",
   "6d96e652810e6b8d": "El servidor lo rechazó.",
-  "276eff36a2e5d689": "Empezar a trabajar en esta incidencia en un hilo nuevo",
+  "3fa5ed9467279daf": "Crear un hilo nuevo vinculado a esta issue",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -12836,7 +12836,6 @@
   ],
   "7f77eca3a806c5db": "Hilos vinculados",
   "06c4e05725e70fdf": [["label"], ". Busca en la paleta de comandos."],
-  "7ba09e5b11e00770": "Empezar",
   "1d1268c1a332a292": "Desvincular de este hilo",
   "882a7614e3caa566": "Vincular a este hilo",
   "bdb2f1444e74c895": "Vincular la issue a un hilo",

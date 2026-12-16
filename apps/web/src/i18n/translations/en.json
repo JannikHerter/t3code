@@ -12630,7 +12630,7 @@
   "85da5e5141fa2893": "Could not unlink the issue",
   "8b025c5face1b204": "Could not link the issue",
   "6d96e652810e6b8d": "The server refused it.",
-  "276eff36a2e5d689": "Start work on this issue in a new thread",
+  "3fa5ed9467279daf": "Create a new thread linked to this issue",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -12643,7 +12643,6 @@
   ],
   "7f77eca3a806c5db": "Linked threads",
   "06c4e05725e70fdf": [["label"], ". Search in the command palette."],
-  "7ba09e5b11e00770": "Start work",
   "1d1268c1a332a292": "Unlink from this thread",
   "882a7614e3caa566": "Link to this thread",
   "bdb2f1444e74c895": "Link issue to a thread",

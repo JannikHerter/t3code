@@ -12903,7 +12903,7 @@
   "85da5e5141fa2893": "Impossible de dissocier le ticket",
   "8b025c5face1b204": "Impossible d’associer le ticket",
   "6d96e652810e6b8d": "Le serveur l’a refusé.",
-  "276eff36a2e5d689": "Commencer à traiter ce ticket dans un nouveau fil",
+  "3fa5ed9467279daf": "Créer un fil lié à ce ticket",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -12916,7 +12916,6 @@
   ],
   "7f77eca3a806c5db": "Fils associés",
   "06c4e05725e70fdf": [["label"], ". Recherchez dans la palette de commandes."],
-  "7ba09e5b11e00770": "Commencer",
   "1d1268c1a332a292": "Dissocier de ce fil",
   "882a7614e3caa566": "Associer à ce fil",
   "bdb2f1444e74c895": "Associer le ticket à un fil",
