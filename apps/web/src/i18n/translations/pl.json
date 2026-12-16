@@ -13930,6 +13930,7 @@
   "85da5e5141fa2893": "Nie udało się odlinkować zgłoszenia",
   "8b025c5face1b204": "Nie udało się podlinkować zgłoszenia",
   "6d96e652810e6b8d": "Serwer go odrzucił.",
+  "276eff36a2e5d689": "Rozpocznij pracę nad tym zgłoszeniem w nowym wątku",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -13944,6 +13945,7 @@
   ],
   "7f77eca3a806c5db": "Podlinkowane wątki",
   "06c4e05725e70fdf": [["label"], ". Szukaj w palecie poleceń."],
+  "7ba09e5b11e00770": "Zacznij pracę",
   "1d1268c1a332a292": "Odlinkuj od tego wątku",
   "882a7614e3caa566": "Podlinkuj do tego wątku",
   "bdb2f1444e74c895": "Podlinkuj zgłoszenie do wątku",

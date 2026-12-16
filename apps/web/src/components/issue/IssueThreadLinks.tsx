@@ -9,7 +9,7 @@ import type {
   ScopedThreadRef,
   ThreadId,
 } from "@t3tools/contracts";
-import { Link2Icon, Link2OffIcon, MessageSquareIcon } from "lucide-react";
+import { Link2Icon, Link2OffIcon, MessageSquareIcon, PlayIcon } from "lucide-react";
 import { useMessages, msg, T, useGT, plural, part } from "gt-react";
 import { useRef, useState } from "react";
 
@@ -33,6 +33,8 @@ import { ThreadLinkPicker } from "../ThreadLinkPicker";
 import { Button } from "../ui/button";
 import { Dialog, DialogPopup, DialogTitle } from "../ui/dialog";
 import { toastManager } from "../ui/toast";
+import { Spinner } from "../ui/spinner";
+import { useStartIssueThread } from "./useStartIssueThread";
 import { SharedTooltipTrigger } from "../ui/shared-tooltip";
 
 /**
@@ -47,7 +49,7 @@ export function IssueThreadLinks({
 }: {
   environmentId: EnvironmentId;
   reference: IssueRef & { readonly host: string };
-  issue: Pick<IssueDetail, "url" | "displayKey" | "title">;
+  issue: IssueDetail;
   threadRef: ScopedThreadRef | null;
 }) {
   const m = useMessages();
@@ -112,6 +114,10 @@ export function IssueThreadLinks({
     setPickerOpen(false);
   };
 
+  const { available, starting, start } = useStartIssueThread(environmentId, issue, (threadId) =>
+    changeLink(threadId, false),
+  );
+  const startLabel = gt`Start work on this issue in a new thread`;
   const linkedThreads = visibleLinkedThreads(
     (relations.data ?? lastRelations)?.threads ?? [],
     environmentId,
@@ -156,6 +162,25 @@ export function IssueThreadLinks({
           label={gt`${{ label: linkedThreadsLabel }}. Search in the command palette.`}
         />
       ) : null}
+      {canOperate && available ? (
+        <SharedTooltipTrigger
+          render={
+            <Button
+              size="xs"
+              variant="secondary"
+              aria-label={startLabel}
+              disabled={pending || starting}
+              onClick={() => void start()}
+            />
+          }
+          label={startLabel}
+        >
+          {starting ? <Spinner /> : <PlayIcon aria-hidden />}
+          <span className="hidden @md/issue-header:inline">
+            <T>Start work</T>
+          </span>
+        </SharedTooltipTrigger>
+      ) : null}
       {canOperate ? (
         <SharedTooltipTrigger
           render={
@@ -165,7 +190,7 @@ export function IssueThreadLinks({
               variant="ghost"
               aria-label={linkedHere ? gt`Unlink from thread` : gt`Link to thread`}
               aria-pressed={thread === null ? undefined : linkedHere}
-              disabled={pending}
+              disabled={pending || starting}
               onClick={() => {
                 if (thread === null) setPickerOpen(true);
                 else void changeLink(thread.id, linkedHere);

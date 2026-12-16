@@ -18,7 +18,7 @@ function readWorkspaceContext(projectRef: ScopedProjectRef) {
   return { project, serverConfig, settings: serverConfig?.settings ?? DEFAULT_SERVER_SETTINGS };
 }
 
-async function newThreadWorkspace(projectRef: ScopedProjectRef, signal: AbortSignal) {
+export async function newThreadWorkspace(projectRef: ScopedProjectRef, signal?: AbortSignal) {
   let { project, serverConfig, settings } = readWorkspaceContext(projectRef);
   let projectFile: T3ProjectFile | null = null;
   const workspaceRoot = project?.workspaceRoot;

@@ -12865,6 +12865,7 @@
   "85da5e5141fa2893": "Não foi possível desvincular a issue",
   "8b025c5face1b204": "Não foi possível vincular a issue",
   "6d96e652810e6b8d": "O servidor recusou.",
+  "276eff36a2e5d689": "Começar a trabalhar nesta issue em uma nova conversa",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -12877,6 +12878,7 @@
   ],
   "7f77eca3a806c5db": "Threads vinculadas",
   "06c4e05725e70fdf": [["label"], ". Pesquise na paleta de comandos."],
+  "7ba09e5b11e00770": "Começar",
   "1d1268c1a332a292": "Desvincular desta thread",
   "882a7614e3caa566": "Vincular a esta thread",
   "bdb2f1444e74c895": "Vincular a issue a uma thread",

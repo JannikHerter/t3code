@@ -12777,6 +12777,7 @@
   "85da5e5141fa2893": "Kunde inte ta bort länken till ärendet",
   "8b025c5face1b204": "Kunde inte länka ärendet",
   "6d96e652810e6b8d": "Servern nekade.",
+  "276eff36a2e5d689": "Börja arbeta med det här ärendet i en ny tråd",
   "ce21db997b2c55f4": [
     [
       "count",
@@ -12789,6 +12790,7 @@
   ],
   "7f77eca3a806c5db": "Länkade trådar",
   "06c4e05725e70fdf": [["label"], ". Sök i kommandopaletten."],
+  "7ba09e5b11e00770": "Börja arbeta",
   "1d1268c1a332a292": "Ta bort länken från den här tråden",
   "882a7614e3caa566": "Länka till den här tråden",
   "bdb2f1444e74c895": "Länka ärendet till en tråd",
